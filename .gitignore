@@ -1,0 +1,17 @@
+# Local build output and caches
+/build/
+/tools/
+/dist/
+*.idsig
+
+# Local test signing key (never publish)
+/signing/*.jks
+
+# Local build logs
+/build-*.log
+
+# IDE / OS clutter
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
