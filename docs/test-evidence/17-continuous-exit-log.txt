@@ -1,0 +1,19 @@
+﻿21:00:32.426 I BYE_PHRASE_MATCHED
+21:00:32.457 I A11Y_CLICK_ACTION depth=0 ok=true
+21:00:32.459 I BYE_HANGUP_CLICKED
+21:00:32.746 I CALL_SIGNAL accessibility=false why=a11y_main_window
+21:00:32.751 I CALL_UI_LEFT
+21:00:32.751 I CONFIGS why=callback n=0
+21:00:33.940 I CALL_SIGNAL notification=false why=nls_after_remove
+21:00:33.942 I CALL_STATE active=false notification=false, accessibility=false, why=nls_after_remove
+21:00:33.944 I CALL_MONITOR active=false why=nls_after_remove state=IN_CALL
+21:00:33.946 I CALL_ENDED_DEBOUNCE ms=1500
+21:00:33.947 I STATE IN_CALL -> WAITING_RESUME
+21:00:35.453 I STATE WAITING_RESUME -> REACQUIRING
+21:00:35.481 I AUDIO_BUILT who=REACQUIRE state=1
+21:00:35.494 I AUDIO_STARTRECORDING who=REACQUIRE recordingState=RECORDSTATE_RECORDING
+21:00:35.500 I CONFIGS why=callback n=1 | src=VOICE_RECOGNITION silenced=false sess=401 own=true fmtRate=16000 devType=15
+21:00:35.601 I KWS_AUDIO_FIRST_FRAME rms=0.0 who=REACQUIRE
+21:00:35.608 I KWS_STREAM_NEW custom="d òu b āo d òu b āo :1.5 #0.4 @豆包豆包"
+21:00:35.609 I STATE REACQUIRING -> LISTENING
+21:00:35.611 I KWS_READY raw=2 accepted=2 suppressed=0

@@ -1,0 +1,10 @@
+﻿08:59:43.818 I CALL_SIGNAL accessibility=true why=a11y_call_window
+08:59:44.118 I CALL_SIGNAL notification=true why=nls_posted
+08:59:48.181 I CALL_SIGNAL accessibility=false why=a11y_main_window
+08:59:49.423 I CALL_SIGNAL notification=false why=nls_after_remove
+08:59:49.428 I CALL_ENDED_DEBOUNCE ms=1500
+08:59:49.429 I STATE IN_CALL -> WAITING_RESUME
+08:59:50.937 I STATE WAITING_RESUME -> REACQUIRING
+08:59:51.095 I STATE REACQUIRING -> LISTENING
+08:59:51.098 I KWS_READY raw=1 accepted=1 suppressed=0
+08:59:55.126 I DEBUG_STATE service=true controller=LISTENING call=notification=false, accessibility=false, why=nls_after_remove own=silenced=false access=true a11yConnected=true nls=true nlsConnected=true overlay=true fsi=true charging=false

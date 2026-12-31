@@ -1,0 +1,37 @@
+“仅充电时监听”测试（debug 构建）
+日期：2026-12-31
+方法：`dumpsys battery set ac 1` 模拟接通充电器；`dumpsys battery unplug` 模拟断开；
+      最后 `dumpsys battery reset` 恢复真实电池状态。未物理拔插充电器。
+
+内部诊断日志摘录：
+08:49:17.589 I CHARGING_ONLY_SAVED true
+08:49:17.594 I SETTINGS_CHANGED threshold=0.4 chargingOnly=true charging=false
+08:49:17.650 I AUDIO_RELEASED who=REACQUIRE frames=3867
+08:49:17.657 I STATE LISTENING -> CHARGING_PAUSED
+08:49:17.658 I PAUSE_CHARGING reason=settings
+08:49:17.661 I CONFIGS why=callback n=0
+08:49:19.872 I DEBUG_STATE service=true controller=CHARGING_PAUSED ... own=ownConfigAbsent(n=0) ... charging=false
+（模拟接通充电器）
+08:49:39.282 I RESUME_CHARGING charging=true
+08:49:39.292 I STATE CHARGING_PAUSED -> REACQUIRING
+08:49:39.307 I AUDIO_BUILT who=REACQUIRE state=1
+08:49:39.319 I AUDIO_STARTRECORDING who=REACQUIRE recordingState=RECORDSTATE_RECORDING
+08:49:39.323 I CONFIGS why=callback n=1 | src=VOICE_RECOGNITION silenced=false sess=1529 own=true fmtRate=16000 devType=15
+08:49:39.428 I STATE REACQUIRING -> LISTENING
+08:49:39.428 I KWS_READY raw=2 accepted=2 suppressed=0
+08:49:42.547 I DEBUG_STATE service=true controller=LISTENING ... own=silenced=false ... charging=true
+（模拟断开充电器）
+08:50:02.140 I AUDIO_RELEASED who=REACQUIRE frames=284
+08:50:02.144 I STATE LISTENING -> CHARGING_PAUSED
+08:50:02.146 I PAUSE_CHARGING reason=battery_changed
+（在未充电状态下关闭“仅充电时监听”）
+08:50:27.973 I CHARGING_ONLY_SAVED false
+08:50:27.976 I SETTINGS_CHANGED threshold=0.4 chargingOnly=false charging=false
+08:50:27.981 I STATE CHARGING_PAUSED -> REACQUIRING
+08:50:28.003 I AUDIO_BUILT who=REACQUIRE state=1
+08:50:28.015 I AUDIO_STARTRECORDING who=REACQUIRE recordingState=RECORDSTATE_RECORDING
+08:50:28.129 I STATE REACQUIRING -> LISTENING
+08:50:28.130 I KWS_READY raw=2 accepted=2 suppressed=0
+08:50:30.277 I DEBUG_STATE service=true controller=LISTENING ... own=silenced=false ... charging=false
+
+结论：暂停/释放、接通恢复、断开再暂停、关闭开关恢复，四种状态转换均通过。

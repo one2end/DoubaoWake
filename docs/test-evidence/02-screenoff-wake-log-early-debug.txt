@@ -1,0 +1,15 @@
+﻿12-31 08:43:28.971 15909 15909 I DoubaoWake: DEBUG_PLAY_START durationMs=13305
+12-31 08:43:31.159 15909 20798 I DoubaoWake: KWS_HIT keyword=豆包豆包 timestamp=1798677811158 rms=21.4
+12-31 08:43:31.161 15909 20531 I DoubaoWake: WAKE_ACCEPTED keyword=豆包豆包 raw=2 accepted=2 suppressed=0
+12-31 08:43:31.186 15909 20531 I DoubaoWake: MIC_RELEASE_BEGIN
+12-31 08:43:31.265 15909 15909 I DoubaoWake: DEBUG_PLAY_STOP reason=controller_left_listening
+12-31 08:43:31.399 15909 20531 I DoubaoWake: MIC_RELEASE_DONE elapsedMs=211 ownConfigPresent=false
+12-31 08:43:31.412 15909 20531 I DoubaoWake: WAKE_REQUEST gen=102
+12-31 08:43:32.277 15909 15909 I DoubaoWake: WAKE_ACTIVITY_OPENED gen=102
+12-31 08:43:32.294 15909 15909 I DoubaoWake: DOUBAO_LAUNCHED_FROM_WAKE
+12-31 08:43:32.797 15909 15909 I DoubaoWake: A11Y_CALL_CLICK result=true
+12-31 08:43:33.304 15909 15909 I DoubaoWake: CALL_SIGNAL accessibility=true why=a11y_call_controls
+12-31 08:43:33.324 15909 20531 I DoubaoWake: STATE LAUNCHING -> IN_CALL
+12-31 08:43:33.325 15909 20531 I DoubaoWake: CALL_ACTIVE why=monitor:a11y_call_controls launchLatencyMs=1903 wakeCount=5
+12-31 08:43:33.511 15909 15909 I DoubaoWake: CALL_SIGNAL notification=true why=nls_posted
+12-31 08:43:41.659 15909 15909 I DoubaoWake: DEBUG_STATE service=true controller=IN_CALL call=notification=true, accessibility=true, why=nls_posted own=ownConfigAbsent(n=1) access=true a11yConnected=true nls=true nlsConnected=true overlay=true fsi=true charging=false

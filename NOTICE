@@ -1,0 +1,43 @@
+DoubaoWake
+==========
+
+This project is licensed under the Apache License, Version 2.0. The original
+GPTWake license notice is retained in LICENSE; the full Apache-2.0 text is in
+licenses/Apache-2.0.txt.
+
+Upstream project
+----------------
+GPTWake
+Copyright (c) the GPTWake contributors
+https://github.com/suddenBook/GPTWake
+License: Apache License 2.0
+Imported revision: 2e31652be39b1751a6a75eac3027716b7d5286b1 (tag v1.1.0)
+
+DoubaoWake includes and adapts GPTWake's Android KWS source (KwsEngine.java,
+AudioProbe.java, AudioStateMonitor.java, WakeWordTokenizer.java and parts of
+the wake state machine / capture design), the sherpa-onnx Android jars and
+native libraries, and the KWS model assets under app/src/main/assets/kws.
+
+Modifications by the DoubaoWake project include: retargeting the launcher and
+state machine to the official Doubao app, removing the Japanese recognition
+engine and measurement/debug tooling from the production path, replacing the
+Compose UI with a small native View UI, adding Doubao notification and
+accessibility call signaling, FSI/WakeActivity handling, MIUI-specific
+permission guidance, charging-only pause, microphone health checks, and a
+self-contained Windows build script. See the source files and docs/TESTING.md.
+
+Other third-party components
+----------------------------
+- sherpa-onnx / onnxruntime native libraries and the sherpa-onnx Kotlin API
+  jar (v1.13.4): Apache License 2.0. See licenses/sherpa-onnx-LICENSE.txt.
+- Kotlin standard library 1.9.0 (runtime dependency of the sherpa-onnx API
+  jar): Apache License 2.0, https://github.com/JetBrains/kotlin.
+- Android SDK command-line tools notice retained in
+  licenses/Android-command-line-tools-NOTICE.txt for build-tool provenance.
+
+DoubaoWake is not affiliated with or endorsed by ByteDance / Doubao. It does
+not modify, repackage or redistribute the Doubao APK. The official Doubao app
+and its account features remain untouched.
+
+To the extent permitted by applicable law, the software is provided "AS IS",
+without warranties or conditions of any kind.

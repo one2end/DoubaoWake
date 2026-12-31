@@ -1,0 +1,12 @@
+Kotlin Standard Library 1.9.0
+=============================
+
+The file app/libs/kotlin-stdlib-1.9.0.jar is the unmodified Kotlin standard
+library runtime, distributed under the Apache License, Version 2.0.
+
+Project: https://github.com/JetBrains/kotlin
+License text: licenses/Apache-2.0.txt
+
+It is required at runtime because the sherpa-onnx Android "classes" jar is
+compiled from Kotlin and calls kotlin.jvm.internal.Intrinsics and related
+standard-library classes.

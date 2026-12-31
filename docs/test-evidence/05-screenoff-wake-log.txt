@@ -1,0 +1,13 @@
+﻿09:00:30.255 I DEBUG_PLAY_START durationMs=13305
+09:00:32.590 I KWS_HIT keyword=豆包豆包 timestamp=1798678832590 rms=26.2
+09:00:32.594 I WAKE_ACCEPTED keyword=豆包豆包 raw=2 accepted=2 suppressed=0
+09:00:32.683 I MIC_RELEASE_DONE elapsedMs=74 ownConfigPresent=false
+09:00:32.689 I WAKE_REQUEST gen=102
+09:00:32.741 I DEBUG_PLAY_STOP reason=controller_left_listening
+09:00:33.216 I WAKE_ACTIVITY_OPENED gen=102
+09:00:33.235 I DOUBAO_LAUNCHED_FROM_WAKE
+09:00:33.486 I A11Y_CALL_CLICK result=true
+09:00:33.801 I CALL_SIGNAL accessibility=true why=a11y_call_window
+09:00:33.824 I STATE LAUNCHING -> IN_CALL
+09:00:33.830 I CALL_ACTIVE why=monitor:a11y_call_window launchLatencyMs=1124 wakeCount=7
+09:00:34.176 I CALL_SIGNAL notification=true why=nls_posted

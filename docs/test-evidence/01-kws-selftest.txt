@@ -1,0 +1,13 @@
+DoubaoWake KWS 离线自测（debug 专用 KwsSelfTest）
+设备：Redmi K60 Pro / Android 15 / 豆包 16.3.0
+日期：2026-12-31
+测试音频：Edge TTS（zh-CN-XiaoxiaoNeural）“豆包豆包”，16 kHz / 16-bit / mono WAV；
+          由 KwsSelfTest 直接转换为 float 帧喂给新加载的 KwsEngine（不经麦克风）。
+
+logcat（tag=DoubaoWake）摘录：
+12-31 08:28:04.311 14899 17433 I DoubaoWake: KWS_MODEL_READY loadMs=569
+12-31 08:28:04.312 14899 17433 I DoubaoWake: KWS_STREAM_NEW custom="d òu b āo d òu b āo :1.5 #0.4 @豆包豆包"
+12-31 08:28:04.376 14899 17433 I DoubaoWake: SELFTEST_HIT keyword=豆包豆包 atFrame=22 elapsedMs=674
+12-31 08:28:04.377 14899 17433 I DoubaoWake: SELFTEST_RESULT hit=true keyword=豆包豆包 atFrame=22 frames=22 elapsedMs=675 phrase=豆包豆包 threshold=0.4
+
+结论：默认唤醒词和固定模型链路在阈值 0.40 下命中；命中发生在第 22 帧，距开始测试 674–675 ms。

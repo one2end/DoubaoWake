@@ -1,0 +1,23 @@
+麦克风健康保护测试（debug 构建，监听中）
+日期：2026-12-31
+方法：`adb shell cmd appops set --uid com.desmond.doubowake RECORD_AUDIO ignore`
+     模拟系统静音采集（不杀进程、不改运行时权限）；随后恢复 AppOps allow。
+
+内部诊断日志摘录：
+08:58:24.815 I DEBUG_STATE service=true controller=LISTENING ... own=silenced=false ... nlsConnected=true ... fsi=true charging=false
+08:58:46.479 I CONFIGS why=callback n=1 | src=VOICE_RECOGNITION silenced=true sess=1601 own=true fmtRate=16000 devType=15
+08:58:52.617 E MIC_SILENCED_OR_MISSING own=silenced=true
+08:58:52.686 I AUDIO_RELEASED who=FGS frames=726
+08:58:52.688 I CONFIGS why=callback n=0
+08:58:52.689 I AUDIO_STOPPED
+08:58:52.691 I STATE LISTENING -> MIC_BLOCKED
+（恢复 RECORD_AUDIO AppOps 为 allow 后）
+08:59:00.750 I CONFIGS why=callback n=1 | src=VOICE_RECOGNITION silenced=true sess=1617 own=true fmtRate=16000 devType=15
+08:59:00.762 I CONFIGS why=callback n=1 | src=VOICE_RECOGNITION silenced=false sess=1617 own=true fmtRate=16000 devType=15
+08:59:00.852 I KWS_AUDIO_FIRST_FRAME rms=0.0 who=FGS
+08:59:00.860 I STATE LOADING -> LISTENING
+08:59:00.860 I KWS_READY raw=0 accepted=0 suppressed=0
+08:59:12.941 I DEBUG_STATE service=true controller=LISTENING ... own=silenced=false ... a11yConnected=true nlsConnected=true overlay=true fsi=true charging=false
+
+结论：约 6.1 秒内检测到采集被静音；释放录音并进入 MIC_BLOCKED；恢复后约 8 秒内自动重听。
+      失败不会伪装成“正在监听”。

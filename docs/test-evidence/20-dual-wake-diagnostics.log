@@ -1,0 +1,229 @@
+﻿22:29:03.633 I BOOT_BOOTSTRAP_STARTED action=android.intent.action.MY_PACKAGE_REPLACED
+22:29:03.650 I A11Y_CONNECTED
+22:29:03.652 I NLS_CONNECTED
+22:29:03.973 I BOOT_FGS_REQUEST_OK
+22:29:03.996 I SERVICE_CREATE
+22:29:04.014 I FGS_START_OK action=com.desmond.doubowake.action.START
+22:29:04.019 I STATE STOPPED -> STARTING
+22:29:04.027 I CONTROLLER_START
+22:29:04.044 I AUDIO_MODE_INITIAL=NORMAL
+22:29:04.049 I AUDIO_STATE_MONITOR_OK
+22:29:04.050 I CONFIGS why=install n=0
+22:29:04.096 I KWS_MODEL_SHA256 kws/encoder-epoch-13-avg-2-chunk-16-left-64.int8.onnx = 408bbd740838c42d5bf6d1c5b80b3c88b616c7860b92d980328b5b068c76ae48
+22:29:04.103 I KWS_MODEL_SHA256 kws/decoder-epoch-13-avg-2-chunk-16-left-64.onnx = 63a22dd60f40fff082ac3e09afa507f6787da36df76ded2fbe145fa233e22c21
+22:29:04.118 I KWS_MODEL_SHA256 kws/joiner-epoch-13-avg-2-chunk-16-left-64.int8.onnx = 190d4067b4cc20b72a42a1916e69d92052000fb7051a427ebb1bc72a69207dc1
+22:29:04.137 I KWS_MODEL_SHA256 kws/tokens.txt = 59d74854c61119e6500de65e1ffbce4f5523d88fd2587cfe77ac8caa6df21898
+22:29:04.151 I KWS_MODEL_SHA256 kws/empty_keywords.txt = 7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6
+22:29:04.152 I KWS_MODEL_LOAD_BEGIN score=1.5 threshold=0.4 trailingBlanks=1
+22:29:04.938 I KWS_MODEL_READY loadMs=785
+22:29:04.941 I STATE STARTING -> LOADING
+22:29:04.986 I AUDIO_BUILT who=FGS state=1
+22:29:05.011 I AUDIO_STARTRECORDING who=FGS recordingState=RECORDSTATE_RECORDING
+22:29:05.074 I CONFIGS why=callback n=1 | src=VOICE_RECOGNITION silenced=false sess=665 own=true fmtRate=16000 devType=15
+22:29:05.126 I KWS_AUDIO_FIRST_FRAME rms=0.0 who=FGS
+22:29:05.133 I KWS_STREAM_NEW custom="d òu b āo d òu b āo :1.5 #0.4 @CALL\nn ǐ h ǎo d òu b āo :1.5 #0.4 @VOICE_INPUT"
+22:29:05.135 I STATE LOADING -> LISTENING
+22:29:05.137 I KWS_READY raw=0 accepted=0 suppressed=0
+22:29:05.660 I TOKENIZER_READY han=26703 english=126052 modelTokens=263 loadMs=641
+22:29:07.892 I NLS_DISCONNECTED
+22:29:08.280 I NLS_CONNECTED
+22:29:10.355 I DEBUG_CMD start
+22:29:10.374 I DEBUG_START_ACTIVITY_REQUESTED
+22:29:13.480 I DEBUG_CMD selftest
+22:29:13.509 I KWS_MODEL_SHA256 kws/encoder-epoch-13-avg-2-chunk-16-left-64.int8.onnx = 408bbd740838c42d5bf6d1c5b80b3c88b616c7860b92d980328b5b068c76ae48
+22:29:13.514 I KWS_MODEL_SHA256 kws/decoder-epoch-13-avg-2-chunk-16-left-64.onnx = 63a22dd60f40fff082ac3e09afa507f6787da36df76ded2fbe145fa233e22c21
+22:29:13.516 I KWS_MODEL_SHA256 kws/joiner-epoch-13-avg-2-chunk-16-left-64.int8.onnx = 190d4067b4cc20b72a42a1916e69d92052000fb7051a427ebb1bc72a69207dc1
+22:29:13.516 I KWS_MODEL_SHA256 kws/tokens.txt = 59d74854c61119e6500de65e1ffbce4f5523d88fd2587cfe77ac8caa6df21898
+22:29:13.517 I KWS_MODEL_SHA256 kws/empty_keywords.txt = 7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6
+22:29:13.517 I KWS_MODEL_LOAD_BEGIN score=1.5 threshold=0.4 trailingBlanks=1
+22:29:14.038 I KWS_MODEL_READY loadMs=521
+22:29:14.039 I KWS_STREAM_NEW custom="d òu b āo d òu b āo :1.5 #0.4 @CALL\nn ǐ h ǎo d òu b āo :1.5 #0.4 @VOICE_INPUT"
+22:29:14.092 I SELFTEST_HIT keyword=CALL atFrame=22 elapsedMs=610
+22:29:14.093 I SELFTEST_RESULT hit=true keyword=CALL atFrame=22 frames=22 elapsedMs=611 callPhrase=豆包豆包 voicePhrase=你好豆包 threshold=0.4
+22:30:04.967 I KWS_STATS framesDelta=749 decodes=748 decodeAvgMs=15.00 maxDecodeMs=76.85 droppedFrames=0 rms=54.1 wallMs=60024 rssKb=23614
+22:30:09.216 I DEBUG_CMD wake_voice
+22:30:09.218 I WAKE_ACCEPTED keyword=TEST_VOICE_INPUT raw=1 accepted=1 suppressed=0
+22:30:09.222 I STATE LISTENING -> MIC_RELEASING
+22:30:09.225 I LAUNCH_WAKELOCK_ACQUIRED
+22:30:09.226 I MIC_RELEASE_BEGIN
+22:30:09.293 I AUDIO_RELEASED who=FGS frames=802
+22:30:09.295 I AUDIO_LOOP_EXIT who=FGS
+22:30:09.295 I AUDIO_JOIN_OK alive=false
+22:30:09.296 I AUDIO_STOPPED
+22:30:09.297 I CONFIGS why=callback n=0
+22:30:09.298 I MIC_RELEASE_DONE elapsedMs=72 ownConfigPresent=false
+22:30:09.299 I STATE MIC_RELEASING -> LAUNCHING
+22:30:09.299 I ONESHOT_VOICE_LAUNCH_BEGIN gen=101 keyword=TEST_VOICE_INPUT
+22:30:09.300 I WAKE_REQUEST gen=101
+22:30:10.612 I WAKE_DIRECT_START gen=101
+22:30:10.652 I WAKE_ACTIVITY_OPENED gen=101
+22:30:10.668 I DOUBAO_LAUNCHED_FROM_WAKE
+22:30:10.668 I WAKE_ACTIVITY_ARM mode=ONESHOT gen=101
+22:30:10.669 I WAKE_ACTIVITY_DONE gen=101
+22:30:10.709 I ONESHOT_VOICE_ARMED
+22:30:11.994 I ONESHOT_VOICE_ALREADY_HOLD_MODE
+22:30:12.041 I ONESHOT_VOICE_READY beep=true holdMs=6000
+22:30:12.370 I ONESHOT_VOICE_HOLD_BEGIN durationMs=6000
+22:30:12.451 I CONFIGS why=callback n=1 | src=MIC silenced=false sess=681 own=false fmtRate=16000 devType=15
+22:30:18.383 I ONESHOT_VOICE_HOLD_RELEASED settleMs=2500
+22:30:18.456 I CONFIGS why=callback n=0
+22:30:20.896 I ONESHOT_VOICE_END reason=voice_input_done
+22:30:20.903 I ONESHOT_VOICE_END reason=voice_input_done
+22:30:20.911 I LAUNCH_WAKELOCK_RELEASED
+22:30:20.916 I STATE LAUNCHING -> REACQUIRING
+22:30:20.949 I AUDIO_BUILT who=REACQUIRE state=1
+22:30:20.962 I AUDIO_STARTRECORDING who=REACQUIRE recordingState=RECORDSTATE_RECORDING
+22:30:20.973 I CONFIGS why=callback n=1 | src=VOICE_RECOGNITION silenced=false sess=689 own=true fmtRate=16000 devType=15
+22:30:21.069 I KWS_AUDIO_FIRST_FRAME rms=0.0 who=REACQUIRE
+22:30:21.075 I KWS_STREAM_NEW custom="d òu b āo d òu b āo :1.5 #0.4 @CALL\nn ǐ h ǎo d òu b āo :1.5 #0.4 @VOICE_INPUT"
+22:30:21.077 I STATE REACQUIRING -> LISTENING
+22:30:21.078 I KWS_READY raw=1 accepted=1 suppressed=0
+22:30:23.741 I DEBUG_CMD state
+22:30:23.754 I DEBUG_STATE service=true controller=LISTENING call=notification=false, accessibility=false, why=init own=silenced=false access=true a11yConnected=true nls=true nlsConnected=true overlay=true fsi=true charging=true byeEnabled=true launchMode=VOICE_INPUT
+22:31:14.333 I CONFIGS why=callback n=2 | src=VOICE_RECOGNITION silenced=false sess=689 own=true fmtRate=16000 devType=15 | src=MIC silenced=false sess=713 own=false fmtRate=48000 devType=15
+22:31:14.519 I CONFIGS why=callback n=1 | src=VOICE_RECOGNITION silenced=false sess=689 own=true fmtRate=16000 devType=15
+22:31:14.562 I CONFIGS why=callback n=2 | src=VOICE_RECOGNITION silenced=false sess=689 own=true fmtRate=16000 devType=15 | src=MIC silenced=false sess=721 own=false fmtRate=48000 devType=15
+22:31:19.723 I CONFIGS why=callback n=1 | src=VOICE_RECOGNITION silenced=false sess=689 own=true fmtRate=16000 devType=15
+22:31:20.998 I KWS_STATS framesDelta=749 decodes=748 decodeAvgMs=12.21 maxDecodeMs=57.31 droppedFrames=0 rms=42.9 wallMs=60076 rssKb=28362
+22:32:21.048 I KWS_STATS framesDelta=750 decodes=750 decodeAvgMs=12.73 maxDecodeMs=53.64 droppedFrames=0 rms=212.1 wallMs=60052 rssKb=28427
+22:33:21.077 I KWS_STATS framesDelta=751 decodes=751 decodeAvgMs=13.07 maxDecodeMs=56.65 droppedFrames=0 rms=197.3 wallMs=60028 rssKb=28491
+22:34:21.160 I KWS_STATS framesDelta=751 decodes=751 decodeAvgMs=13.12 maxDecodeMs=52.80 droppedFrames=0 rms=38.3 wallMs=60081 rssKb=28556
+22:35:21.208 I KWS_STATS framesDelta=750 decodes=750 decodeAvgMs=12.99 maxDecodeMs=53.76 droppedFrames=0 rms=43.3 wallMs=60051 rssKb=28733
+22:36:21.237 I KWS_STATS framesDelta=751 decodes=751 decodeAvgMs=13.24 maxDecodeMs=71.01 droppedFrames=0 rms=35.8 wallMs=60028 rssKb=28782
+22:36:58.816 I BOOT_BOOTSTRAP_STARTED action=android.intent.action.MY_PACKAGE_REPLACED
+22:36:58.826 I NLS_CONNECTED
+22:36:58.843 I A11Y_CONNECTED
+22:36:59.114 I BOOT_FGS_REQUEST_OK
+22:36:59.128 I SERVICE_CREATE
+22:36:59.140 I FGS_START_OK action=com.desmond.doubowake.action.START
+22:36:59.144 I STATE STOPPED -> STARTING
+22:36:59.147 I CONTROLLER_START
+22:36:59.153 I AUDIO_MODE_INITIAL=NORMAL
+22:36:59.157 I AUDIO_STATE_MONITOR_OK
+22:36:59.159 I CONFIGS why=install n=0
+22:36:59.200 I KWS_MODEL_SHA256 kws/encoder-epoch-13-avg-2-chunk-16-left-64.int8.onnx = 408bbd740838c42d5bf6d1c5b80b3c88b616c7860b92d980328b5b068c76ae48
+22:36:59.208 I KWS_MODEL_SHA256 kws/decoder-epoch-13-avg-2-chunk-16-left-64.onnx = 63a22dd60f40fff082ac3e09afa507f6787da36df76ded2fbe145fa233e22c21
+22:36:59.212 I KWS_MODEL_SHA256 kws/joiner-epoch-13-avg-2-chunk-16-left-64.int8.onnx = 190d4067b4cc20b72a42a1916e69d92052000fb7051a427ebb1bc72a69207dc1
+22:36:59.216 I KWS_MODEL_SHA256 kws/tokens.txt = 59d74854c61119e6500de65e1ffbce4f5523d88fd2587cfe77ac8caa6df21898
+22:36:59.219 I KWS_MODEL_SHA256 kws/empty_keywords.txt = 7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6
+22:36:59.220 I KWS_MODEL_LOAD_BEGIN score=1.5 threshold=0.4 trailingBlanks=1
+22:37:00.007 I KWS_MODEL_READY loadMs=787
+22:37:00.010 I STATE STARTING -> LOADING
+22:37:00.040 I AUDIO_BUILT who=FGS state=1
+22:37:00.057 I AUDIO_STARTRECORDING who=FGS recordingState=RECORDSTATE_RECORDING
+22:37:00.065 I CONFIGS why=callback n=1 | src=VOICE_RECOGNITION silenced=false sess=737 own=true fmtRate=16000 devType=15
+22:37:00.160 I KWS_AUDIO_FIRST_FRAME rms=0.0 who=FGS
+22:37:00.163 I KWS_STREAM_NEW custom="d òu b āo d òu b āo :1.5 #0.4 @CALL\nn ǐ h ǎo d òu b āo :1.5 #0.4 @VOICE_INPUT"
+22:37:00.164 I STATE LOADING -> LISTENING
+22:37:00.165 I KWS_READY raw=0 accepted=0 suppressed=0
+22:37:00.389 I TOKENIZER_READY han=26703 english=126052 modelTokens=263 loadMs=1045
+22:37:01.490 I NLS_DISCONNECTED
+22:37:01.911 I NLS_CONNECTED
+22:37:03.959 I DEBUG_CMD start
+22:37:03.977 I DEBUG_START_ACTIVITY_REQUESTED
+22:37:07.089 I DEBUG_CMD state
+22:37:07.092 I DEBUG_STATE service=true controller=LISTENING call=notification=false, accessibility=false, why=init own=silenced=false access=true a11yConnected=true nls=true nlsConnected=true overlay=true fsi=true charging=true byeEnabled=true launchMode=CALL
+22:38:00.082 I KWS_STATS framesDelta=750 decodes=749 decodeAvgMs=10.72 maxDecodeMs=53.97 droppedFrames=0 rms=35.9 wallMs=60070 rssKb=19463
+22:39:00.165 I KWS_STATS framesDelta=751 decodes=751 decodeAvgMs=13.12 maxDecodeMs=75.64 droppedFrames=0 rms=38.4 wallMs=60081 rssKb=19560
+22:40:00.216 I KWS_STATS framesDelta=750 decodes=750 decodeAvgMs=14.01 maxDecodeMs=73.63 droppedFrames=0 rms=47.9 wallMs=60053 rssKb=19609
+22:41:00.248 I KWS_STATS framesDelta=751 decodes=751 decodeAvgMs=13.58 maxDecodeMs=74.96 droppedFrames=0 rms=221.1 wallMs=60029 rssKb=19690
+22:42:00.246 I KWS_STATS framesDelta=750 decodes=750 decodeAvgMs=13.22 maxDecodeMs=54.65 droppedFrames=0 rms=36.0 wallMs=60001 rssKb=19770
+22:43:00.375 I KWS_STATS framesDelta=751 decodes=751 decodeAvgMs=13.86 maxDecodeMs=78.61 droppedFrames=0 rms=33.2 wallMs=60129 rssKb=19819
+22:44:00.411 I KWS_STATS framesDelta=751 decodes=751 decodeAvgMs=13.13 maxDecodeMs=73.11 droppedFrames=0 rms=162.2 wallMs=60033 rssKb=19900
+22:44:49.164 I KWS_HIT keyword=VOICE_INPUT timestamp=1798728289163 rms=30.8
+22:44:49.166 I WAKE_ACCEPTED keyword=VOICE_INPUT raw=1 accepted=1 suppressed=0
+22:44:49.175 I STATE LISTENING -> MIC_RELEASING
+22:44:49.184 I LAUNCH_WAKELOCK_ACQUIRED
+22:44:49.188 I MIC_RELEASE_BEGIN
+22:44:49.255 I AUDIO_RELEASED who=FGS frames=5863
+22:44:49.256 I AUDIO_LOOP_EXIT who=FGS
+22:44:49.257 I AUDIO_JOIN_OK alive=false
+22:44:49.257 I AUDIO_STOPPED
+22:44:49.258 I MIC_RELEASE_DONE elapsedMs=70 ownConfigPresent=false
+22:44:49.260 I STATE MIC_RELEASING -> LAUNCHING
+22:44:49.260 I ONESHOT_VOICE_LAUNCH_BEGIN gen=101 keyword=VOICE_INPUT
+22:44:49.260 I WAKE_REQUEST gen=101
+22:44:49.263 I CONFIGS why=callback n=0
+22:44:50.579 I WAKE_DIRECT_START gen=101
+22:44:50.652 I WAKE_ACTIVITY_OPENED gen=101
+22:44:50.673 I DOUBAO_LAUNCHED_FROM_WAKE
+22:44:50.676 I WAKE_ACTIVITY_ARM mode=ONESHOT gen=101
+22:44:50.677 I WAKE_ACTIVITY_DONE gen=101
+22:44:50.681 I ONESHOT_VOICE_ARMED
+22:44:51.100 I ONESHOT_VOICE_ALREADY_HOLD_MODE
+22:44:51.153 I ONESHOT_VOICE_READY beep=true holdMs=6000
+22:44:51.465 I ONESHOT_VOICE_HOLD_BEGIN durationMs=6000
+22:44:51.556 I CONFIGS why=callback n=1 | src=MIC silenced=false sess=753 own=false fmtRate=16000 devType=15
+22:44:57.479 I ONESHOT_VOICE_HOLD_RELEASED settleMs=2500
+22:44:57.549 I CONFIGS why=callback n=0
+22:44:59.985 I ONESHOT_VOICE_END reason=voice_input_done
+22:44:59.990 I ONESHOT_VOICE_END reason=voice_input_done
+22:44:59.999 I LAUNCH_WAKELOCK_RELEASED
+22:45:00.007 I STATE LAUNCHING -> REACQUIRING
+22:45:00.030 I AUDIO_BUILT who=REACQUIRE state=1
+22:45:00.046 I AUDIO_STARTRECORDING who=REACQUIRE recordingState=RECORDSTATE_RECORDING
+22:45:00.052 I CONFIGS why=callback n=1 | src=VOICE_RECOGNITION silenced=false sess=761 own=true fmtRate=16000 devType=15
+22:45:00.152 I KWS_AUDIO_FIRST_FRAME rms=0.0 who=REACQUIRE
+22:45:00.159 I KWS_STREAM_NEW custom="d òu b āo d òu b āo :1.5 #0.4 @CALL\nn ǐ h ǎo d òu b āo :1.5 #0.4 @VOICE_INPUT"
+22:45:00.160 I STATE REACQUIRING -> LISTENING
+22:45:00.161 I KWS_READY raw=1 accepted=1 suppressed=0
+22:46:00.076 I KWS_STATS framesDelta=750 decodes=749 decodeAvgMs=11.59 maxDecodeMs=55.89 droppedFrames=0 rms=36.1 wallMs=60064 rssKb=21273
+22:47:00.155 I KWS_STATS framesDelta=751 decodes=751 decodeAvgMs=11.18 maxDecodeMs=74.55 droppedFrames=0 rms=17.4 wallMs=60080 rssKb=25778
+22:47:11.503 I DEBUG_CMD play
+22:47:11.563 I DEBUG_PLAY_START durationMs=13305
+22:47:13.772 I KWS_HIT keyword=CALL timestamp=1798728433771 rms=23.3
+22:47:13.772 I WAKE_ACCEPTED keyword=CALL raw=2 accepted=2 suppressed=0
+22:47:13.774 I STATE LISTENING -> MIC_RELEASING
+22:47:13.776 I LAUNCH_WAKELOCK_ACQUIRED
+22:47:13.776 I MIC_RELEASE_BEGIN
+22:47:13.842 I AUDIO_RELEASED who=REACQUIRE frames=1671
+22:47:13.843 I AUDIO_LOOP_EXIT who=REACQUIRE
+22:47:13.844 I AUDIO_JOIN_OK alive=false
+22:47:13.845 I AUDIO_STOPPED
+22:47:13.846 I MIC_RELEASE_DONE elapsedMs=69 ownConfigPresent=false
+22:47:13.847 I STATE MIC_RELEASING -> LAUNCHING
+22:47:13.848 I CALL_LAUNCH_BEGIN gen=102 keyword=CALL
+22:47:13.848 I WAKE_REQUEST gen=102
+22:47:13.857 I DEBUG_PLAY_STOP reason=controller_left_listening
+22:47:13.867 I CONFIGS why=callback n=0
+22:47:14.965 I THRESHOLD_SAVED 0.35000002
+22:47:14.968 I SETTINGS_CHANGED threshold=0.35000002 chargingOnly=false charging=true
+22:47:15.157 I WAKE_DIRECT_START gen=102
+22:47:15.203 I WAKE_ACTIVITY_OPENED gen=102
+22:47:15.225 I DOUBAO_LAUNCHED_FROM_WAKE
+22:47:15.226 I WAKE_ACTIVITY_ARM mode=CONTINUOUS gen=102
+22:47:15.226 I WAKE_ACTIVITY_DONE gen=102
+22:47:15.257 I A11Y_AUTOMATION_ARMED
+22:47:15.778 I A11Y_ENTRY_FOUND source=view_id
+22:47:15.831 I A11Y_CLICK_ACTION depth=0 ok=true
+22:47:15.840 I A11Y_CALL_CLICK result=true
+22:47:15.841 I A11Y_AUTOMATION_STOPPED reason=click_sent
+22:47:16.286 I CALL_SIGNAL accessibility=true why=a11y_call_window
+22:47:16.286 I CALL_STATE active=true notification=false, accessibility=true, why=a11y_call_window
+22:47:16.287 I CALL_UI_ENTERED byeEnabled=true
+22:47:16.289 I CALL_MONITOR active=true why=a11y_call_window state=LAUNCHING
+22:47:16.292 I AUDIO_STOPPED
+22:47:16.297 I LAUNCH_WAKELOCK_RELEASED
+22:47:16.299 I STATE LAUNCHING -> IN_CALL
+22:47:16.301 I CALL_ACTIVE why=monitor:a11y_call_window launchLatencyMs=2443 wakeCount=25
+22:47:16.510 I CONFIGS why=callback n=1 | src=MIC silenced=false sess=785 own=false fmtRate=16000 devType=15
+22:47:16.511 I CALL_SIGNAL notification=true why=nls_posted
+22:47:16.703 I CALL_BYE_SUBTITLE_ALREADY_ON
+22:48:37.171 I CALL_SIGNAL accessibility=false why=a11y_main_window
+22:48:37.173 I CALL_UI_LEFT
+22:48:37.174 I CONFIGS why=callback n=0
+22:48:38.381 I CALL_SIGNAL notification=false why=nls_after_remove
+22:48:38.383 I CALL_STATE active=false notification=false, accessibility=false, why=nls_after_remove
+22:48:38.385 I CALL_MONITOR active=false why=nls_after_remove state=IN_CALL
+22:48:38.386 I CALL_ENDED_DEBOUNCE ms=1500
+22:48:38.387 I STATE IN_CALL -> WAITING_RESUME
+22:48:39.895 I STATE WAITING_RESUME -> REACQUIRING
+22:48:39.939 I AUDIO_BUILT who=REACQUIRE state=1
+22:48:39.964 I AUDIO_STARTRECORDING who=REACQUIRE recordingState=RECORDSTATE_RECORDING
+22:48:39.967 I CONFIGS why=callback n=1 | src=VOICE_RECOGNITION silenced=false sess=809 own=true fmtRate=16000 devType=15
+22:48:40.068 I KWS_AUDIO_FIRST_FRAME rms=0.0 who=REACQUIRE
+22:48:40.075 I KWS_STREAM_NEW custom="d òu b āo d òu b āo :1.5 #0.35000002 @CALL\nn ǐ h ǎo d òu b āo :1.5 #0.35000002 @VOICE_INPUT"
+22:48:40.077 I STATE REACQUIRING -> LISTENING
+22:48:40.079 I KWS_READY raw=2 accepted=2 suppressed=0
+22:48:43.271 I DEBUG_CMD state
+22:48:43.285 I DEBUG_STATE service=true controller=LISTENING call=notification=false, accessibility=false, why=nls_after_remove own=silenced=false access=true a11yConnected=true nls=true nlsConnected=true overlay=true fsi=true charging=true byeEnabled=true launchMode=CALL

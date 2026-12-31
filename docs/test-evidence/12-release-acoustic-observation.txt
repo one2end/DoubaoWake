@@ -1,0 +1,40 @@
+release APK 声学唤醒观察记录（2026-12-31）
+APK：DoubaoWake-1.0.0-release.apk（无 DebugReceiver / 无 wake_test.wav）
+设备：Redmi K60 Pro / Android 15 / 豆包 16.3.0 / 无安全锁屏
+
+1) 安装后界面截图（docs/screenshots/release-listening.png）：
+   - 状态“正在监听”
+   - “核心权限已就绪”
+   - 麦克风、通知、通知使用权、无障碍、显示在其他应用上层、全屏通知均“已开启”
+   - “小米：后台弹出 / 锁屏显示”为“按需设置”（测试前已在系统其他权限中设为始终允许）
+
+2) 播放方式（独立于 DoubaoWake）：
+   - 将 TTS WAV 推送到手机 /sdcard/Music/doubowake_wake_test.wav
+   - 通过 Android Resolver 选择系统“媒体查看器”，点“仅一次”，WAV 开始播放
+   - 约 6 秒后发送 KEYCODE_MEDIA_PAUSE；随后 3 秒查询：
+
+     mCurrentFocus=Window{... com.larus.nova/com.larus.voicecall.impl.ui.RealtimeCallActivity}
+     dumpsys notification --noredact:
+       pkg=com.desmond.doubowake id=7311
+       android.title=String (豆包唤醒 · 通话中 · 已释放麦克风)
+
+   - 截图：docs/screenshots/release-realtime-call.png（实时通话页“你可以开始说话”）
+
+3) 挂断后：
+   - 前台回到 com.larus.nova/com.larus.home.impl.alias.AliasActivity1（豆包主页）
+   - dumpsys notification 中本应用通知标题恢复为“豆包唤醒 · 正在监听”
+   - 打开应用截图（docs/screenshots/release-listening-after-hangup.png）：状态“正在监听”
+   - 向下滚动截图（docs/screenshots/release-diagnostic-log.png）：
+       09:14:52.237 I CALL_ENDED_DEBOUNCE ms=1500
+       09:14:52.237 I STATE IN_CALL -> WAITING_RESUME
+       09:14:53.747 I STATE WAITING_RESUME -> REACQUIRING
+       09:14:53.777 I AUDIO_BUILT who=REACQUIRE state=1
+       09:14:53.789 I AUDIO_STARTRECORDING who=REACQUIRE recordingState=RECORDSTATE_RECORDING
+       09:14:53.792 I CONFIGS why=callback n=1 | src=VOICE_RECOGNITION silenced=false sess=1809 own=true fmtRate=16000 devType=15
+       09:14:53.890 I KWS_AUDIO_FIRST_FRAME rms=0.0 who=REACQUIRE
+       09:14:53.896 I KWS_STREAM_NEW custom="d òu b āo d òu b āo :1.5 #0.4 @豆包豆包"
+       09:14:53.897 I STATE REACQUIRING -> LISTENING
+       09:14:53.897 I KWS_READY raw=1 accepted=1 suppressed=0
+
+结论：release 包（不含测试入口）经外部声学回放完成 唤醒 → 实时通话 → 挂断恢复 的端到端验证。
+注：release 包不是 debuggable，无法用 run-as 读取完整 diagnostics.log；以上日志来自界面诊断日志截图。

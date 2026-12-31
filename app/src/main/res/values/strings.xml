@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">豆包唤醒</string>
+    <string name="accessibility_label">豆包唤醒 · 通话入口操作</string>
+    <string name="accessibility_summary">连续问答：点击豆包“打电话”并本地识别用户侧通话字幕；一问一答：打开豆包语音输入并自动按住说话</string>
+    <string name="accessibility_description">DoubaoWake 的此服务只在官方豆包 App 内生效：连续问答模式下点击“打电话”入口、确认通话界面；若“通话语音退出与自动返回”开启，则在通话中显示字幕并仅在内存中读取用户侧字幕以识别“豆包退出/豆包，再见”，随后点击官方挂断按钮。一问一答模式不进入通话，而是打开豆包聊天、点击语音输入并模拟按住“按住说话”约 6 秒后松手发送，随后恢复监听。字幕不保存、不显示在日志、不上传；不读取一问一答的聊天内容，不操作锁屏，不在其它 App 中执行操作。只有你明确开启后才会生效，可随时关闭。</string>
+    <string name="notification_listener_label">豆包唤醒 · 通话状态</string>
+</resources>
